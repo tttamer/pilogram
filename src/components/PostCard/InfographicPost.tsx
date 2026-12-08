@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
-import { MapPin } from 'lucide-react';
+import { MapPin, ZoomIn } from 'lucide-react';
 import type { StudyPost } from '../../types/post';
+import { ImageLightbox } from './ImageLightbox';
 
 interface InfographicPostProps {
   post: StudyPost;
@@ -15,6 +16,7 @@ export const InfographicPost: React.FC<InfographicPostProps> = ({
   const [activeHotspotId, setActiveHotspotId] = useState<string | null>(
     info?.hotspots[0]?.id ?? null
   );
+  const [zoomOpen, setZoomOpen] = useState(false);
 
   if (!info) return null;
   const activeHotspot = info.hotspots.find((h) => h.id === activeHotspotId);
@@ -25,10 +27,30 @@ export const InfographicPost: React.FC<InfographicPostProps> = ({
         <span className="font-bold text-purple-400 uppercase tracking-widest text-[10px] iphone:text-[11px] bg-purple-500/10 px-2.5 py-1 rounded-md border border-purple-500/20">
           Infográfico Técnico
         </span>
-        <span className="text-zinc-400 text-[11px]">
-          Toque nos pinos ({info.hotspots.length} pontos)
-        </span>
+        <div className="flex items-center gap-2">
+          <span className="text-zinc-400 text-[11px]">
+            Toque nos pinos ({info.hotspots.length} pontos)
+          </span>
+          <button
+            type="button"
+            onClick={() => {
+              onInteract();
+              setZoomOpen(true);
+            }}
+            className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-700 text-[10px] font-semibold text-sky-400 hover:bg-zinc-800 transition"
+          >
+            <ZoomIn className="w-3 h-3" />
+            Ampliar
+          </button>
+        </div>
       </div>
+      {zoomOpen && (
+        <ImageLightbox
+          src={info.image_url}
+          alt={post.source.anchor_concept}
+          onClose={() => setZoomOpen(false)}
+        />
+      )}
 
       <div className="relative rounded-2xl overflow-hidden border border-zinc-800 bg-black/60 p-2 shadow-inner">
         <img

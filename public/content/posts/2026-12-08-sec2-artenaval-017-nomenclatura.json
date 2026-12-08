@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-08-sec2-artenaval-017-nomenclatura",
+  "created_at": "2026-12-08T19:44:00Z",
+  "batch_cycle": 1,
+  "persona_id": "arte.naval",
+  "section_id": "sec-2",
+  "source": {
+    "book": "Maurílio M. Fonseca – Arte Naval (Vol. I)",
+    "chapter": "Cap. 1 – Nomenclatura do Navio (Fig. 1-3) + RIPEAM Regra 21",
+    "pages": "p. 21–29 • Fig. 1-3 (p. 25)",
+    "anchor_concept": "Nomenclatura Exterior do Navio, Bordos (RIPEAM), Zonas do Casco e Dimensões"
+  },
+  "format": "flashcard_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Slide 1/3 • Nomenclatura do Navio & Referencial RIPEAM",
+      "prompt": "Toque na imagem para ampliar os 19 itens! Para um observador no Plano Diametral (05) olhando para AV: (1) Quais são os bordos, suas cores no RIPEAM e as partes curvas do costado a vante e a ré? (2) Qual é a relação exata entre Pontal (14), Calado (09/17) e Borda-Livre (12)?",
+      "media_url": "./content/posts/media/nomenclatura-do-navio-ripeam-dark.svg"
+    },
+    {
+      "type": "concept",
+      "title": "Slide 2/3 • Bordos (RIPEAM), Conveses e Regiões do Costado",
+      "body": "• Plano Diametral (05): Plano vertical longitudinal de simetria que passa pela quilha.\n• Boreste – BE (06): Bordo à DIREITA olhando para a proa (AV) • Luz Verde 112,5° no RIPEAM.\n• Bombordo – BB (08): Bordo à ESQUERDA olhando para a proa (AV) • Luz Vermelha 112,5° no RIPEAM.\n• Bochecha / Amura (04) vs. Alheta (16): Partes curvas do costado junto à proa (04) e junto à popa (16), em ambos os bordos.\n• Castelo (03) vs. Tombadilho (18): Conveses parciais elevados na proa (Castelo) e na popa (Tombadilho), acima do Convés principal contínuo (07).",
+      "media_url": "./content/posts/media/nomenclatura-do-navio-ripeam-dark.svg"
+    },
+    {
+      "type": "answer",
+      "title": "Slide 3/3 • Obras Vivas/Mortas, Pontal, Borda-Livre e Calado",
+      "body": "• Obras Vivas e Carena (11): Parte do casco ABAIXO do plano de flutuação em plena carga (imersa). 'Carena' designa com mais propriedade o invólucro externo do casco nas obras vivas.\n• Obras Mortas (15): Parte do casco ACIMA do plano de flutuação em plena carga (sempre emersa).\n• Linha-d'Água (10): Faixa pintada de proa a popa que separa obras vivas de obras mortas (sua aresta inferior corresponde à flutuação leve).\n• Pontal (14) = Calado (09/17) + Borda-Livre (12): O Pontal vai da quilha até o convés principal a meia-nau; a Borda-Livre vai da linha-d'água até a borda do convés; e a Boca (19) é a maior largura transversal.",
+      "exam_tip": "ATENÇÃO DUPLA DE PROVA (FONSECA Cap. 1): (1) Na Fig. 1-3 impressa na p. 25 do livro original, as setas 06 (Boreste) e 08 (Bombordo) estão invertidas em relação a AR/AV — nunca memorize o lado errado! Olhando de AR para AV, a direita é sempre BE (Verde). (2) A aresta INFERIOR da faixa da linha-d'água é a linha de flutuação leve!"
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Toque no diagrama para ampliar em tela cheia 🔍 Fig. 1-3 clássica do Maurílio Fonseca (p. 25) redesenhada em alta definição com as cores oficiais do RIPEAM-72 (BE Verde / BB Vermelho), correção geométrica dos bordos e legenda temática em 4 blocos! #ArteNaval #MaurilioFonseca #NomenclaturaDoNavio #RIPEAM #PSCPP #Praticagem",
+  "tags": ["ArteNaval", "MaurilioFonseca", "NomenclaturaDoNavio", "RIPEAM", "Boreste", "Bombordo", "Pontal", "ObrasVivas"],
+  "difficulty": 2
+}

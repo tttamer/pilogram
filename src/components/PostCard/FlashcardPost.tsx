@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { RotateCw, ChevronLeft, ChevronRight, Lightbulb } from 'lucide-react';
 import type { StudyPost } from '../../types/post';
+import { ImageLightbox, ZoomableDiagram } from './ImageLightbox';
 
 interface FlashcardPostProps {
   post: StudyPost;
@@ -12,6 +13,7 @@ export const FlashcardPost: React.FC<FlashcardPostProps> = ({
   onInteract,
 }) => {
   const [slideIdx, setSlideIdx] = useState(0);
+  const [zoomOpen, setZoomOpen] = useState(false);
   const slides = post.slides;
   const current = slides[slideIdx] ?? slides[0];
 
@@ -44,13 +46,23 @@ export const FlashcardPost: React.FC<FlashcardPostProps> = ({
         </h3>
 
         {current.media_url && (
-          <div className="rounded-2xl overflow-hidden bg-black/60 border border-zinc-800/80 p-3 shadow-inner">
-            <img
+          <>
+            <ZoomableDiagram
               src={current.media_url}
               alt={current.title}
-              className="w-full h-44 iphone:h-52 object-contain"
+              onOpen={() => {
+                onInteract();
+                setZoomOpen(true);
+              }}
             />
-          </div>
+            {zoomOpen && (
+              <ImageLightbox
+                src={current.media_url}
+                alt={current.title}
+                onClose={() => setZoomOpen(false)}
+              />
+            )}
+          </>
         )}
 
         {current.prompt && (

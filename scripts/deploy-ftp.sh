@@ -18,20 +18,25 @@ fi
 : "${FTP_PASS:?Missing FTP_PASS in .env.deploy}"
 : "${FTP_REMOTE_DIR:?Missing FTP_REMOTE_DIR in .env.deploy}"
 
-echo "==> [1/3] Committing new or updated posts to Git..."
+echo "==> [1/3] Committing and pushing new or updated posts to Git..."
 git add public/ src/ tailwind.config.js index.html scripts/ package.json || true
 if ! git diff --cached --quiet; then
   git commit -m "content: add/update PSCPP-Gram study posts ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
-  if [[ -n "${GITHUB_TOKEN:-}" ]]; then
-    git push "https://${GITHUB_TOKEN}@github.com/tttamer/pilogram.git" main
-  elif git remote get-url origin >/dev/null 2>&1; then
-    git push origin main
-  fi
+fi
+if [[ -n "${GITHUB_TOKEN:-}" ]]; then
+  git push "https://${GITHUB_TOKEN}@github.com/tttamer/pilogram.git" main
+elif git remote get-url origin >/dev/null 2>&1; then
+  git push origin main
 fi
 
-echo "==> [2/3] Building production bundle..."
-npm run build
-cp -f public/.htaccess dist/.htaccess
+if [[ "${SKIP_BUILD:-0}" != "1" || ! -f "dist/index.html" ]]; then
+  echo "==> [2/3] Building production bundle..."
+  npm run build
+  cp -f public/.htaccess dist/.htaccess
+else
+  echo "==> [2/3] Using pre-built dist/ bundle..."
+  cp -f public/.htaccess dist/.htaccess
+fi
 
 echo "==> [3/3] Uploading changed files to cPanel via FTP ($FTP_HOST:$FTP_REMOTE_DIR)..."
 python3 - <<'PYEOF'
