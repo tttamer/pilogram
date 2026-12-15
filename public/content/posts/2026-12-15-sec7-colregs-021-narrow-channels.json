@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-15-sec7-colregs-021-narrow-channels",
+  "created_at": "2026-12-15T22:03:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte B • Seção I – Regra 9 & Regra 34(c),(e)",
+    "pages": "Regra 9",
+    "anchor_concept": "Navegação em Canais Estreitos e Vias de Acesso"
+  },
+  "format": "flashcard_flip",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Regra 9 • Canais Estreitos (Narrow Channels)",
+      "prompt": "Em um canal estreito: (1) Qual lado do canal deve ser mantido? (2) Quem NÃO pode impedir o trânsito nem cruzar? (3) Quais os sinais de ultrapassagem (9-e) e curva cega (9-f)?",
+      "media_url": "./content/posts/media/colregs-3d-021-rule9-narrow-channels.png"
+    },
+    {
+      "type": "answer",
+      "title": "Borda de Boreste • Não Impedir (<20m/Vela/Pesca) • Sinais da R.34",
+      "body": "TRECHO LITERAL • RIPEAM-72 Regra 9:\n• 9(a): Manter-se tão próximo quanto possível do limite exterior do canal que esteja a seu BORESTE (BE), sempre que seguro e praticável.\n• 9(b): Embarcação < 20 m ou à VELA não deve impedir a passagem de embarcação que só possa navegar com segurança dentro do canal.\n• 9(c): Embarcação engajada na PESCA não deve impedir a passagem de qualquer outra embarcação navegando dentro do canal.\n• 9(d): NÃO CRUZAR o canal se impedir passagem de embarcação restrita ao canal (na dúvida, esta pode soar 5+ apitos curtos • • • • •).\n• 9(e) + 34(c): Ultrapassagem que exija manobra do alcançado: (– – •) por BE; (– – • •) por BB; alcançado concorda com (– • – •).\n• 9(f) + 34(e): Curva com obstáculo visual: 1 apito longo (–); resposta do outro lado: 1 apito longo (–).\n• 9(g): Evitar fundear em canal estreito.",
+      "exam_tip": "A Regra 9(e)(ii) determina expressamente que a troca de sinais NÃO isenta a embarcação alcançadora de suas obrigações segundo a Regra 13!"
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regra 9 completa do RIPEAM em 3D: borda de Boreste, proibição de impedir/cruzar e apitos em canal estreito. #RIPEAM #COLREG #Regra9 #CanaisEstreitos #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra9",
+    "CanaisEstreitos"
+  ],
+  "difficulty": 2
+}

@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-15-sec7-colregs-023-sailing",
+  "created_at": "2026-12-15T22:05:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte B • Seção II – Regras 11 e 12",
+    "pages": "Regras 11–12",
+    "anchor_concept": "Embarcações à Vela (Amura a BB, Barlavento e Dúvida)"
+  },
+  "format": "flashcard_flip",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Regras 11 e 12 • Embarcações à Vela",
+      "prompt": "Quando duas embarcações à vela se aproximam com risco de abalroamento: (1) Vento em bordos diferentes; (2) Vento pelo mesmo bordo; (3) Em caso de dúvida. Como se define o bordo de barlavento?",
+      "media_url": "./content/posts/media/colregs-3d-023-rules11-12-sailing.png"
+    },
+    {
+      "type": "answer",
+      "title": "Amura a BB Manobra • Barlavento Manobra • Oposto à Vela Grande",
+      "body": "TRECHO LITERAL • RIPEAM-72 Regra 12:\n• 12(a)(i): Quando cada uma tiver o vento de um bordo diferente, a que recebe o vento por BOMBORDO deverá manter-se fora do caminho da outra.\n• 12(a)(ii): Quando ambas tiverem o vento do mesmo bordo, a que estiver a BARLAVENTO deverá manter-se fora do caminho da que estiver a SOTAVENTO.\n• 12(a)(iii): Se uma embarcação que recebe vento por bombordo avista outra a barlavento e NÃO pode determinar com certeza o bordo do vento desta, deverá manter-se fora do caminho da outra.\n• 12(b): Bordo de BARLAVENTO é o bordo OPOSTO àquele em que estiver caçada a vela grande (ou, em pano redondo, a maior vela latina).",
+      "exam_tip": "Cuidado: se o veleiro estiver usando motor (propulsão mecânica) além das velas, ele é considerado embarcação de PROPULSÃO MECÂNICA (Regra 3-b/c) — perde a prioridade da Regra 18!"
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regras 11 e 12 do RIPEAM: os 3 casos entre embarcações à vela e a definição de barlavento. #RIPEAM #COLREG #Regra12 #Vela #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra11",
+    "Regra12",
+    "Vela"
+  ],
+  "difficulty": 2
+}

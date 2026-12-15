@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-15-sec7-colregs-020-risk-action",
+  "created_at": "2026-12-15T22:02:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte B • Seção I – Regras 7 e 8",
+    "pages": "Regras 7–8",
+    "anchor_concept": "Risco de Abalroamento e Manobra Evasiva Positiva e Ampla"
+  },
+  "format": "flashcard_flip",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Regras 7 e 8 • Risco de Abalroamento & Manobra",
+      "prompt": "Quando o risco de abalroamento deve ser considerado existente (Regra 7) e quais são as características obrigatórias da manobra para evitá-lo (Regra 8)?",
+      "media_url": "./content/posts/media/colregs-3d-020-rules7-8-risk-action.png"
+    },
+    {
+      "type": "answer",
+      "title": "Marcação Constante (e Dúvida!) • Manobra Positiva, Ampla e Antecipada",
+      "body": "REGRA 7 (Risco de Abalroamento):\n• 7(a): Em caso de DÚVIDA, considerar que o risco EXISTE.\n• 7(c): NÃO fazer suposições com base em informações escassas, especialmente informações radar.\n• 7(d)(i): Considerar risco existente se a marcação na agulha (bússola) de embarcação que se aproxima NÃO variar apreciavelmente.\n• 7(d)(ii): Mesmo com variação apreciável, pode haver risco ao aproximar-se de navio muito grande, reboque ou a curta distância.\n\nREGRA 8 (Manobra para Evitar Abalroamento):\n• 8(a): Positiva, com ampla antecedência e conforme boa prática marinha.\n• 8(b): Alteração de rumo/velocidade suficientemente grande para ser prontamente percebida (evitar sucessão de pequenas alterações!).\n• 8(c): Só alteração de rumo pode ser a mais eficaz se houver espaço livre suficiente.\n• 8(e): Se necessário para evitar colisão ou ganhar tempo, reduzir velocidade, parar máquinas ou dar atrás.",
+      "exam_tip": "Regra 8(f): Uma embarcação obrigada a 'não impedir' a passagem de outra continua obrigada a tomar ação antecipada e, se houver risco de abalroamento, cumprir integralmente todas as Regras da Parte B!"
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regras 7 e 8 do RIPEAM/COLREG: Marcação constante, proibição de suposições radar escassas e manobra ampla. #RIPEAM #COLREG #Regra7 #Regra8 #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra7",
+    "Regra8",
+    "RiscoDeAbalroamento"
+  ],
+  "difficulty": 2
+}

@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-15-sec7-colregs-030-mines-anchor-aground",
+  "created_at": "2026-12-15T22:12:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte C – Luzes e Marcas • Regras 27(c),(e),(f), 30 e 31",
+    "pages": "Regras 27, 30, 31",
+    "anchor_concept": "Varredura de Minas, Mergulho (Alfa), Fundeadas e Encalhadas"
+  },
+  "format": "flashcard_flip",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Regras 27(c/e/f), 30 e 31 • Minas, Mergulho, Fundeio e Encalhe",
+      "prompt": "Memorize as luzes, marcas e distâncias de: (1) Varredura de Minas; (2) Mergulho em porte pequeno; (3) Fundeada (<50m, ≥50m, ≥100m); (4) Encalhada.",
+      "media_url": "./content/posts/media/colregs-3d-030-rules27-30-31-mines-anchor-aground.png"
+    },
+    {
+      "type": "answer",
+      "title": "3 Verdes (1.000m) • Bandeira Alfa (1m) • Fundeio (50m/100m) • 3 Esferas",
+      "body": "• 27(c) Reboque com RAM: luzes de REBOQUE (R.24) + luzes/marcas de RAM (R.27-b).\n• 27(e) Mergulho (porte pequeno): réplica rígida da bandeira 'A' (ALFA) do CIS com altura ≥ 1 m, visível 360°.\n• 27(f) Varredura de Minas: 3 luzes VERDES 360° (ou 3 ESFERAS) em cruz (1 no tope + 1 em cada lais da verga). Indica perigo aproximar-se a < 1.000 metros!\n• 30(a)-(c) Fundeada: 1 branca 360° a vante (ou 1 ESFERA de dia) + 1 branca a ré mais baixa (dispensável se L < 50 m). Iluminação de convés OBRIGATÓRIA se L ≥ 100 m.\n• 30(d) Encalhada: luzes de FUNDEIO + 2 luzes VERMELHAS 360° verticais; de dia: 3 ESFERAS pretas verticais (dispensada se L < 12 m).",
+      "exam_tip": "COMPARE AS ESFERAS PRETAS: 1 Esfera = Fundeada (R.30-a) | 2 Esferas = Sem Governo NUC (R.27-a) | 3 Esferas verticais = Encalhada (R.30-d) | 3 Esferas em cruz = Varredura de Minas (R.27-f)!"
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regras 27(c/e/f), 30 e 31 do RIPEAM em 3D: Varredura (1.000m), Bandeira Alfa, Fundeio (50/100m) e Encalhe (3 esferas). #RIPEAM #COLREG #Regra27 #Regra30 #Fundeio #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra27",
+    "Regra30",
+    "Fundeio",
+    "Encalhe"
+  ],
+  "difficulty": 2
+}

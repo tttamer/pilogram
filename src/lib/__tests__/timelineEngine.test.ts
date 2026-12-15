@@ -67,7 +67,7 @@ describe('timelineEngine — Weighted Randomization & Loop Logic', () => {
       section_filter: targetSection,
       seen_ids: sectionIds,
       bookmarked_ids: [],
-      limit: 10,
+      limit: Math.max(10, sectionIds.length),
     });
 
     expect(result.cycle_reset_triggered).toBe(false);

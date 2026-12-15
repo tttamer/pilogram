@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-15-sec7-colregs-034-parts-ef-annexes",
+  "created_at": "2026-12-15T22:16:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "IMO COLREG 2018 / RIPEAM-72",
+    "chapter": "Partes E & F (Regras 38–41) e Anexos I & III",
+    "pages": "Regras 38–41, Anexos I e III",
+    "anchor_concept": "Isenções, Auditoria Obrigatória IMO (III Code) e Cotas Técnicas"
+  },
+  "format": "flashcard_flip",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Partes E & F (Regras 38–41) + Anexos I e III",
+      "prompt": "O que tratam as Partes E (Regra 38) e F (Regras 39–41) do COLREG 2018, e quais as principais cotas de posicionamento de mastros (Anexo I) e frequências de apitos (Anexo III)?",
+      "media_url": "./content/posts/media/colregs-3d-034-rules38-41-annexes.png"
+    },
+    {
+      "type": "answer",
+      "title": "Isenções (1977) • Auditoria III Code (R.39–41) • Cotas Anexo I & III",
+      "body": "• PARTE E (Regra 38 — Isenções): Para navios cuja quilha foi batida antes de 15/07/1977 (isenções permanentes de reposicionamento e temporárias de 4 e 9 anos).\n• PARTE F (Regras 39–41 — Adicionada pela Res. A.1085(28)): Verificação de Cumprimento — torna obrigatória a Auditoria dos Estados Membros da IMO (IMSAS) com base no Código III (Res. A.1070(28)).\n• ANEXO I (Luzes de Mastro em L ≥ 20 m): altura de vante entre 6 m e 12 m (≥ boca, sem exceder 12 m); a ≤ 1/4 L da proa; separação horizontal entre mastros ≥ 1/2 L (não precisa > 100 m); mastro de ré ≥ 4,5 m mais alto que o de vante. Telas das luzes de bordo: PRETO FOSCO.\n• ANEXO III (Frequência Fundamental do Apito): L ≥ 200 m (70–200 Hz, 2 MN) | 75–200 m (130–350 Hz, 1,5 MN) | 20–75 m (250–700 Hz, 1 MN).",
+      "exam_tip": "FOCO DE PROVA RECENTE: A Parte F (Regras 39, 40 e 41) foi incorporada ao COLREG pela Resolução A.1085(28) para implementar as auditorias obrigatórias do Código III da IMO!"
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Partes E e F (Regras 38 a 41) + Anexos I e III do COLREG 2018 em 3D: fechando 100% do regulamento! #RIPEAM #COLREG #Regra38 #ParteF #AnexoI #AnexoIII #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra38",
+    "ParteF",
+    "AnexoI",
+    "AnexoIII"
+  ],
+  "difficulty": 3
+}

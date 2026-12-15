@@ -1,0 +1,38 @@
+{
+  "id": "2026-12-15-sec7-colregs-022-tss",
+  "created_at": "2026-12-15T22:04:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte B • Seção I – Regra 10",
+    "pages": "Regra 10",
+    "anchor_concept": "Esquemas de Separação de Tráfego (TSS)"
+  },
+  "format": "flashcard_flip",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Regra 10 • Esquemas de Separação de Tráfego (TSS)",
+      "prompt": "Em um TSS adotado pela IMO: (1) Como se deve cruzar uma faixa de tráfego (atenção: aproamento vs rumo)? (2) Como entrar/sair lateralmente? (3) Quem pode usar a Zona de Tráfego Costeiro?",
+      "media_url": "./content/posts/media/colregs-3d-022-rule10-tss.png"
+    },
+    {
+      "type": "answer",
+      "title": "Aproamento Perpendicular (90°) • Menor Ângulo • Zona Costeira",
+      "body": "TRECHO LITERAL • IMO COLREG 2018 Rule 10:\n• 10(a): Não isenta nenhuma embarcação de sua obrigação sob qualquer outra Regra.\n• 10(b): Seguir na faixa no sentido geral; manter-se safo da linha/zona de separação; entrar/sair pelas extremidades ou lateralmente com o MENOR ÂNGULO possível.\n• 10(c): Evitar cruzar faixas de tráfego; se obrigada a cruzar, fazê-lo com o APROAMENTO (heading) o mais próximo possível da PERPENDICULAR (90°) à direção geral do fluxo.\n• 10(d): Zona de Tráfego Costeiro: só para quem não pode usar a faixa com segurança, ou embarcações < 20 m, à vela, pesca, ou demandando/saindo de porto, instalação offshore ou estação de praticagem.\n• 10(i)/(j): Pesca não impede nenhuma embarcação; < 20 m e vela não impedem navio a motor.\n• 10(k)/(l): Isenção para RAM em manutenção de auxílios à navegação ou cabos submarinos.",
+      "exam_tip": "PEGADINHA CLÁSSICA: O cruzamento da Regra 10(c) é com o APROAMENTO (proa / heading) perpendicular ao fluxo, e NÃO o rumo no fundo (COG) — mesmo que haja corrente transversal!"
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regra 10 (TSS) do RIPEAM/COLREG em 3D: cruzamento com aproamento a 90°, zona costeira e isenções de RAM. #RIPEAM #COLREG #Regra10 #TSS #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra10",
+    "TSS"
+  ],
+  "difficulty": 2
+}
