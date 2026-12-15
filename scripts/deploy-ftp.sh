@@ -66,7 +66,7 @@ with ftplib.FTP(host, timeout=30) as ftp:
     # 1. Clean obsolete posts, media and old hashed assets from remote
     for sub in ["content/posts", "content/posts/media", "assets"]:
         try:
-            remote_sub = f"{remote_root}/{sub}".lstrip("/")
+            remote_sub = "/" + f"{remote_root}/{sub}".lstrip("/")
             for rf in ftp.nlst(remote_sub):
                 fname = os.path.basename(rf)
                 if fname in [".", ".."]:
@@ -75,7 +75,7 @@ with ftplib.FTP(host, timeout=30) as ftp:
                 if not local_match.exists():
                     try:
                         ftp.delete(f"{remote_sub}/{fname}")
-                        print(f"Removed obsolete remote file: {sub}/{fname}")
+                        print(f"Removed obsolete remote file: {sub}/{fname}", flush=True)
                     except Exception:
                         pass
         except Exception:
@@ -89,10 +89,10 @@ with ftplib.FTP(host, timeout=30) as ftp:
         # Preserve server-side runtime state.json if it already exists
         if rel == "content/state.json":
             continue
-        remote_file = f"{remote_root}/{rel}"
+        remote_file = "/" + f"{remote_root}/{rel}".lstrip("/")
         remote_parent = os.path.dirname(remote_file)
         ensure_remote_dir(ftp, remote_parent)
         with open(file_path, "rb") as f:
             ftp.storbinary(f"STOR {remote_file}", f)
-print("FTP sync completed successfully.")
+print("FTP sync completed successfully.", flush=True)
 PYEOF
