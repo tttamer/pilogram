@@ -20,12 +20,14 @@ describe('PSCPP-Gram Responsive iPhone 14 UI', () => {
   it('allows flipping flashcards, filtering by section, and triggering the end-of-timeline loop', async () => {
     render(<App />);
 
-    // Click the specific RIPEAM flashcard flip button
-    const postHandle = screen.getAllByText(/colregs/i)[0];
-    const postArticle = postHandle.closest('article');
+    // Click the first flashcard_flip button ("Virar Card (Ver Resposta)")
+    const flipBtn = screen.getAllByRole('button', { name: /Virar Card/i }).find((btn) =>
+      /Ver Resposta/i.test(btn.textContent ?? '')
+    );
+    expect(flipBtn).toBeDefined();
+    const postArticle = flipBtn!.closest('article');
     expect(postArticle).not.toBeNull();
-    const flipBtn = within(postArticle!).getByRole('button', { name: /Virar Card/i });
-    fireEvent.click(flipBtn);
+    fireEvent.click(flipBtn!);
     expect(
       within(postArticle!).getAllByText(/Voltar para Pergunta/i).length
     ).toBeGreaterThan(0);

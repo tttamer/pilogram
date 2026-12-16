@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-16-sec7-colregs-020-vigia-velocidade",
+  "created_at": "2026-12-16T23:02:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte B • Seção I – Regras 4, 5 e 6",
+    "pages": "Regras 4–6",
+    "anchor_concept": "Vigia Permanente e os 6+6 Fatores da Velocidade Segura"
+  },
+  "format": "flashcard_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Slide 1/2 • Vigia e Velocidade Segura",
+      "media_url": "./content/posts/media/colregs-020-vigia-velocidade-s01.png",
+      "prompt": "Quais meios compõem a vigilância da Regra 5 e quando se aplicam as Regras 4 a 10?"
+    },
+    {
+      "type": "answer",
+      "title": "Slide 2/2 • Tabela 6(a) + 6(b) da Velocidade Segura",
+      "media_url": "./content/posts/media/colregs-020-vigia-velocidade-s02.png",
+      "body": "Fatores gerais e fatores adicionais com radar em uso.",
+      "exam_tip": "O radar complementa, mas nunca substitui a vigilância visual e auditiva exigida pela Regra 5."
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regras 4, 5 e 6 do RIPEAM-72: vigia visual/auditiva e tabela completa dos 6+6 fatores da velocidade segura. #RIPEAM #COLREG #Regra5 #Regra6 #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra5",
+    "Regra6",
+    "Vigia"
+  ],
+  "difficulty": 2
+}

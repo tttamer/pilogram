@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-16-sec7-colregs-030-sinais-manobra",
+  "created_at": "2026-12-16T23:12:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte D – Regras 32, 33 e 34",
+    "pages": "Regras 32–34",
+    "anchor_concept": "Equipamentos Sonoros e Sinais de Manobra"
+  },
+  "format": "flashcard_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Slide 1/2 • Apito, Sino, Gongo e Manobra",
+      "media_url": "./content/posts/media/colregs-030-sinais-manobra-s01.png",
+      "prompt": "Quais equipamentos sonoros são exigidos em 12m, 20m e 100m e o que significam 1, 2, 3 e 5 apitos curtos?"
+    },
+    {
+      "type": "answer",
+      "title": "Slide 2/2 • Tabela das Regras 32–34",
+      "media_url": "./content/posts/media/colregs-030-sinais-manobra-s02.png",
+      "body": "Tabela completa de equipamentos e sinais de manobra à vista.",
+      "exam_tip": "3 apitos curtos significa 'Estou dando máquinas a ré' (operating astern propulsion), mesmo se o navio ainda tiver seguimento a vante."
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regras 32, 33 e 34 do RIPEAM-72: apito/sino/gongo (12m, 20m, 100m), sinais de manobra à vista e sinal luminoso de 5 MN. #RIPEAM #COLREG #Regra33 #Regra34 #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra32",
+    "Regra33",
+    "Regra34",
+    "SinaisSonoros"
+  ],
+  "difficulty": 2
+}

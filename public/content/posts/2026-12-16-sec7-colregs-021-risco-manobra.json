@@ -1,0 +1,40 @@
+{
+  "id": "2026-12-16-sec7-colregs-021-risco-manobra",
+  "created_at": "2026-12-16T23:03:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte B • Seção I – Regras 7 e 8",
+    "pages": "Regras 7–8",
+    "anchor_concept": "Risco de Abalroamento e Manobra Evasiva"
+  },
+  "format": "flashcard_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Slide 1/2 • Risco e Manobra (Regras 7–8)",
+      "media_url": "./content/posts/media/colregs-021-risco-manobra-s01.png",
+      "prompt": "Quando considerar que há risco de abalroamento e quais os requisitos da manobra evasiva?"
+    },
+    {
+      "type": "answer",
+      "title": "Slide 2/2 • Tabela das Regras 7 e 8",
+      "media_url": "./content/posts/media/colregs-021-risco-manobra-s02.png",
+      "body": "Dispositivos essenciais e pegadinhas das Regras 7 e 8.",
+      "exam_tip": "Mesmo quando a marcação varia, pode haver risco de abalroamento com navio muito grande, reboque ou a curta distância (Regra 7-d-ii)."
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regras 7 e 8 do RIPEAM-72: marcação constante, exceção da Regra 7(d)(ii), manobra ampla e Regra 8(f). #RIPEAM #COLREG #Regra7 #Regra8 #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra7",
+    "Regra8",
+    "RiscoDeAbalroamento"
+  ],
+  "difficulty": 2
+}

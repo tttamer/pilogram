@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-16-sec7-colregs-032-atencao-perigo",
+  "created_at": "2026-12-16T23:14:00Z",
+  "batch_cycle": 1,
+  "persona_id": "ripeam.colregs",
+  "section_id": "sec-7",
+  "source": {
+    "book": "RIPEAM-72 (DPC) / IMO COLREG 2018",
+    "chapter": "Parte D – Regras 36, 37 e Anexo IV",
+    "pages": "Regras 36–37, Anexo IV",
+    "anchor_concept": "Sinais para Chamar Atenção e Sinais de Perigo"
+  },
+  "format": "flashcard_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Slide 1/2 • Atenção e Perigo (Regras 36–37)",
+      "media_url": "./content/posts/media/colregs-032-atencao-perigo-s01.png",
+      "prompt": "Quais os limites do uso de holofote (Regra 36) e os sinais oficiais de perigo (Anexo IV)?"
+    },
+    {
+      "type": "answer",
+      "title": "Slide 2/2 • Tabela do Anexo IV",
+      "media_url": "./content/posts/media/colregs-032-atencao-perigo-s02.png",
+      "body": "Cores, bandeiras, sinais sonoros e GMDSS do Anexo IV.",
+      "exam_tip": "Luz de perigo é sempre VERMELHA; fumaça de perigo é sempre LARANJA; bandeiras NC ou quadrada + esfera."
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Regras 36, 37 e Anexo IV do RIPEAM-72: limites do holofote e lista completa de sinais de perigo (Distress Signals). #RIPEAM #COLREG #Regra37 #AnexoIV #PSCPP",
+  "tags": [
+    "RIPEAM",
+    "COLREGs",
+    "Regra36",
+    "Regra37",
+    "AnexoIV",
+    "SinaisDePerigo"
+  ],
+  "difficulty": 2
+}
