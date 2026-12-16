@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-16-sec5-balizamento-035-mapa-iala-completo",
+  "created_at": "2026-12-16T23:25:00Z",
+  "batch_cycle": 1,
+  "persona_id": "migueles.bowditch",
+  "section_id": "sec-5",
+  "source": {
+    "book": "IALA Maritime Buoyage System (NP 735 / Carta 12.000)",
+    "chapter": "Mapa Geral Diurno e Noturno – Todos os Sinais IALA",
+    "pages": "Complementares/iala-sistema-balizamento-dia-noite.jpg",
+    "anchor_concept": "Leitura Integrada de Balizamento (Diurno + Ritmos Luminosos Noturnos)"
+  },
+  "format": "infographic",
+  "slides": [],
+  "infographic": {
+    "image_url": "./content/posts/media/iala-sistema-balizamento-dia-noite.jpg",
+    "summary": "Toque nos pinos numerados sobre a imagem (parte superior = DIURNO / cego; parte inferior = NOTURNO / ritmos luminosos). ATENÇÃO: esta prancha clássica mostra a Região A (Verde a BE / Encarnado a BB); no Brasil (Região B), apenas as laterais trocam de cor — todos os demais sinais são idênticos!",
+    "hotspots": [
+      {
+        "id": "hs-iala-1",
+        "x": 30,
+        "y": 46,
+        "label": "1. Águas Seguras (Entrada)",
+        "detail": "Faixas verticais encarnadas e brancas, tope 1 esfera encarnada. Na parte noturna: luz BRANCA com ritmo Iso, Oc, LpL 10s ou Mo(A) (• –)."
+      },
+      {
+        "id": "hs-iala-2",
+        "x": 30,
+        "y": 37,
+        "label": "2. Perigo Isolado",
+        "detail": "Preta com faixa(s) larga(s) encarnada(s), tope 2 ESFERAS PRETAS verticais. Na parte noturna: luz BRANCA Lp(2) (dois lampejos por período)."
+      },
+      {
+        "id": "hs-iala-3",
+        "x": 24,
+        "y": 24,
+        "label": "3. Balizamento Especial",
+        "detail": "Bóia AMARELA com tope em 'X' amarelo. Indica área especial (despejos, cabos, exercícios, separação de tráfego). Luz AMARELA com ritmo que não conflita com cardinais/perigo/águas seguras."
+      },
+      {
+        "id": "hs-iala-4",
+        "x": 49,
+        "y": 25,
+        "label": "4. Novo Perigo (Casco Soçobrado)",
+        "detail": "Casco recentemente soçobrado balizado por 2 sinais idênticos (duplicação obrigatória em perigo grave) + luzes de lampejos rápidos/muito rápidos e possível Racon código 'D' (– • •)."
+      },
+      {
+        "id": "hs-iala-5",
+        "x": 50,
+        "y": 14,
+        "label": "5. Sinais Cardinais (N / L / S / O)",
+        "detail": "Topo superior (Norte: 2 cones ▲▲, LpR/LpMR contínuo), direita (Leste: base a base ▲▼, GrLpR 3), inferior (Sul: ▼▼, GrLpR 6 + LpL), esquerda (Oeste: ponta a ponta ▼▲, GrLpR 9)."
+      },
+      {
+        "id": "hs-iala-6",
+        "x": 49,
+        "y": 34,
+        "label": "6. Sinais Laterais & Preferenciais (Atenção Região A vs B!)",
+        "detail": "Nesta figura (Região A), entrando pelo canal: Verde cônica a BE e Encarnada cilíndrica a BB. NO BRASIL (Região B), as laterais se invertem: Encarnada (E) fica a Boreste e Verde (V) a Bombordo!"
+      }
+    ]
+  },
+  "video": null,
+  "caption": "Prancha completa do Sistema de Balizamento IALA (Dia + Noite) em infográfico interativo! Toque nos 6 pinos para revisar cada sinal e seu ritmo luminoso noturno. #Balizamento #IALA #Carta12000 #PSCPP #Praticagem",
+  "tags": ["Balizamento", "IALA", "Infografico", "Carta12000", "RitmosLuminosos"],
+  "difficulty": 3
+}

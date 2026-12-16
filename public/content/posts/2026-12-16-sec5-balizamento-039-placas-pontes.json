@@ -1,0 +1,39 @@
+{
+  "id": "2026-12-16-sec5-balizamento-039-placas-pontes",
+  "created_at": "2026-12-16T23:29:00Z",
+  "batch_cycle": 1,
+  "persona_id": "migueles.bowditch",
+  "section_id": "sec-5",
+  "source": {
+    "book": "DHN / Marinha do Brasil – Carta 12.000 & Sistema B da IALA",
+    "chapter": "Sinalização de Pontes em Hidrovias (NORMAM)",
+    "pages": "Quadro Resumo Pontes (bg5)",
+    "anchor_concept": "Placas de Sinalização em Pontes (Vãos e Pilares)"
+  },
+  "format": "flashcard_carousel",
+  "slides": [
+    {
+      "type": "question",
+      "title": "Slide 1/2 • Tabela Visual de Placas em Pontes",
+      "media_url": "./content/posts/media/balizamento-039-placas-pontes-s01.png",
+      "prompt": "O que indicam cada uma das 5 placas oficiais instaladas nos vãos e pilares de pontes em hidrovias?"
+    },
+    {
+      "type": "answer",
+      "title": "Slide 2/2 • Foco de Prova: Travessia de Pontes",
+      "media_url": "./content/posts/media/balizamento-039-placas-pontes-s02.png",
+      "body": "Diferença entre 1 e 2 losangos amarelos e regra fixa dos pilares.",
+      "exam_tip": "As placas de pilar (Triângulo Verde = direita; Retângulo Encarnado = esquerda) não dependem de estar subindo ou descendo o rio."
+    }
+  ],
+  "infographic": null,
+  "video": null,
+  "caption": "Publicação dedicada às Placas de Sinalização em Pontes: tabela visual com os 5 símbolos oficiais e regras de travessia. #Balizamento #Pontes #Hidrovia #NORMAM #PSCPP",
+  "tags": [
+    "Balizamento",
+    "Pontes",
+    "Hidrovia",
+    "NORMAM"
+  ],
+  "difficulty": 2
+}
